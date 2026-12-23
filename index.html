@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; connect-src 'self' https://api.frankfurter.dev https://api.frankfurter.app https://api.hyperliquid.xyz https://api.openai.com https://api.otari.ai https://openrouter.ai">
+  <title>RateBeacon · Independent FX &amp; Clearing Rate-Card Oracle</title>
+  <link rel="icon" href="./mark.svg">
+  <link rel="agent-manifest" href="./agent-manifest.json">
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./app.mjs"></script>
+</head>
+<body id="top">
+<header>
+  <div class="wrap line">
+    <a class="brand" href="#top"><img src="./mark.svg" alt="">RateBeacon</a>
+    <nav aria-label="Sections"><a href="#top">Rates</a><a href="#verify">Verify</a><a href="#chat">Agent chat</a></nav>
+    <a class="external" href="./agent-manifest.json">Manifest ↗</a>
+  </div>
+</header>
+<main class="wrap">
+  <div class="lead">
+    <div>
+      <h1>Clearing rate cards</h1>
+      <p>Compare the cost of moving a dollar or inspect hourly funding across venues.</p>
+    </div>
+    <a class="stamp" href="#network"><span aria-hidden="true"></span>Read-only oracle</a>
+  </div>
+  <section class="panel" aria-label="Public market cards">
+    <div class="picks" id="markets">
+      <div role="group" aria-label="USD invoice corridors">
+        <b>USD →</b>
+        <button data-code="EUR" aria-pressed="true">EUR</button>
+        <button data-code="GBP" aria-pressed="false">GBP</button>
+        <button data-code="SGD" aria-pressed="false">SGD</button>
+      </div>
+      <div role="group" aria-label="Perpetuals">
+        <b>Perps</b>
+        <button data-code="BTC" aria-pressed="false">BTC</button>
+        <button data-code="ETH" aria-pressed="false">ETH</button>
+        <button data-code="SOL" aria-pressed="false">SOL</button>
+      </div>
+      <button id="reset" class="ghost">Reset to snapshot</button>
+    </div>
+    <div class="matrix">
+      <div class="rate">
+        <div class="line"><b class="eyebrow" id="reference">1 USD equals</b><span id="source">Checking…</span></div>
+        <div class="figure"><strong id="value">—</strong> <span id="unit"></span></div>
+        <div id="stamp">Verifying local SHA-256…</div>
+        <div id="amountbox">
+          <label for="amount">Example amount</label>
+          <div class="field"><span>USD</span><input id="amount" type="number" inputmode="decimal" min="100" max="10000000" step="0.01" value="10000" required autocomplete="off"></div>
+        </div>
+        <div id="open" hidden><span>Open interest</span><strong id="interest"></strong></div>
+        <button id="refresh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 11a7 7 0 1 0-2 6M19 4v7h-7"/></svg>Fetch live reference</button>
+        <small id="provider">Public FX via Frankfurter. No amounts shared.</small>
+      </div>
+      <div class="results" aria-live="polite">
+        <h2 id="costs">Rail comparison</h2>
+        <div class="legend" id="legend"><span>Fee</span><span>FX markup</span></div>
+        <div id="comparison"></div>
+        <p id="note"></p>
+      </div>
+    </div>
+    <p id="alert" role="status" hidden></p>
+  </section>
+  <div class="twins">
+    <section class="panel block" id="verify">
+      <h2><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 3 6v5q1 7 9 11 8-4 9-11V6Z"/><path d="m8 11 3 3 5-5"/></svg>Verify a receipt</h2>
+      <p>Check the signature, hash chain and amounts in an OpenClear JSON file. The file stays in your tab.</p>
+      <button id="upload">Choose receipt</button>
+      <input type="file" id="file" hidden accept=".json,application/json">
+      <p id="valid" role="status" hidden></p>
+    </section>
+    <section class="panel block" id="network">
+      <h2><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="17" r="3"/><circle cx="18" cy="17" r="3"/><circle cx="12" cy="6" r="3"/><path d="m10 9-3 5m7-5 3 5M9 17h6"/></svg>Public interface</h2>
+      <p>Four read actions for any caller. No wallet, account access or order placement.</p>
+      <div class="links"><a href="./ratebeacon.network.json">Network ↗</a><a href="./data/rate-cards.json">Snapshot ↗</a><a href="./fingerprint.json">SHA-256 ↗</a></div>
+      <details><summary>View actions and manifest fingerprint</summary><code id="pin"></code><dl id="catalog"></dl></details>
+    </section>
+  </div>
+  <section class="panel block" id="chat">
+    <h2>Agent chat</h2>
+    <p>Optional. Use only public data. Your question and tool results go to the selected provider. Charges may apply.</p>
+    <form id="settings" autocomplete="off">
+      <label>Provider<select id="provider-choice"><option value="openai">OpenAI</option><option value="otari">Mozilla Otari</option><option value="openrouter">OpenRouter</option></select></label>
+      <label>Model<input id="model" required value="gpt-5.4-mini" pattern="[A-Za-z0-9_:.\/\-]{1,120}"></label>
+      <label>API key for this tab<input id="ns-key" data-agent-check="key" type="password" autocomplete="off" required></label>
+      <button type="submit" id="ns-apply" data-agent-check="key-save">Apply settings</button>
+      <button type="button" id="forget" class="ghost">Clear key</button>
+    </form>
+    <p id="status" role="status">No key saved. All rate cards work without a key.</p>
+    <form id="question" autocomplete="off">
+      <label>Ask RateBeacon<textarea id="ns-input" rows="2" data-agent-check="input" placeholder="Which invoice corridors can you compare?" maxlength="1200" required></textarea></label>
+      <button type="submit" id="ns-send" data-agent-check="send">Send</button>
+      <button type="button" id="stop" hidden>Stop</button>
+    </form>
+    <output id="trace"></output>
+    <pre id="answer" aria-live="polite"></pre>
+  </section>
+</main>
+<footer class="wrap">RateBeacon · Independent public reference data <a href="#top">Back to top ↑</a></footer>
+</body></html>

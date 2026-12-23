@@ -1,0 +1,7 @@
+{
+  "protocol": "nsdeploy-agent-mcp/v1",
+  "network": "ratebeacon",
+  "front_man": "RateBeaconAgent",
+  "available": false,
+  "reason": "Static deployment. Four public reads are available through the action bridge."
+}

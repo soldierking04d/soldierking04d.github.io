@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "ratebeacon",
+      "front_man": "RateBeaconAgent",
+      "aliases": [
+        "ratebeacon",
+        "RateBeaconAgent"
+      ],
+      "url": "ratebeacon"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

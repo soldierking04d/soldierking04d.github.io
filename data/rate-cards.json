@@ -1,0 +1,213 @@
+{
+  "fx": {
+    "EUR": {
+      "corridor": "EUR",
+      "asOf": "2026-12-22",
+      "source": "snapshot",
+      "rate": 0.9342,
+      "rails": [
+        {
+          "rail": "SWIFT",
+          "fixedCents": 2500,
+          "feeBps": 8,
+          "hiddenFxBps": 122,
+          "hours": 48
+        },
+        {
+          "rail": "Wise-SEPA",
+          "fixedCents": 200,
+          "feeBps": 38,
+          "hiddenFxBps": 3,
+          "hours": 6
+        },
+        {
+          "rail": "Card-Processor",
+          "fixedCents": 30,
+          "feeBps": 150,
+          "hiddenFxBps": 115,
+          "hours": 24
+        },
+        {
+          "rail": "Stablecoin USDC",
+          "fixedCents": 600,
+          "feeBps": 12,
+          "hiddenFxBps": 21,
+          "hours": 0.25
+        }
+      ]
+    },
+    "GBP": {
+      "corridor": "GBP",
+      "asOf": "2026-12-22",
+      "source": "snapshot",
+      "rate": 0.7926,
+      "rails": [
+        {
+          "rail": "SWIFT",
+          "fixedCents": 2500,
+          "feeBps": 8,
+          "hiddenFxBps": 122,
+          "hours": 48
+        },
+        {
+          "rail": "Wise-SEPA",
+          "fixedCents": 200,
+          "feeBps": 38,
+          "hiddenFxBps": 3,
+          "hours": 6
+        },
+        {
+          "rail": "Card-Processor",
+          "fixedCents": 30,
+          "feeBps": 150,
+          "hiddenFxBps": 115,
+          "hours": 24
+        },
+        {
+          "rail": "Stablecoin USDC",
+          "fixedCents": 600,
+          "feeBps": 12,
+          "hiddenFxBps": 21,
+          "hours": 0.25
+        }
+      ]
+    },
+    "SGD": {
+      "corridor": "SGD",
+      "asOf": "2026-12-22",
+      "source": "snapshot",
+      "rate": 1.3468,
+      "rails": [
+        {
+          "rail": "SWIFT",
+          "fixedCents": 2500,
+          "feeBps": 8,
+          "hiddenFxBps": 122,
+          "hours": 48
+        },
+        {
+          "rail": "Wise-SEPA",
+          "fixedCents": 200,
+          "feeBps": 38,
+          "hiddenFxBps": 3,
+          "hours": 6
+        },
+        {
+          "rail": "Card-Processor",
+          "fixedCents": 30,
+          "feeBps": 150,
+          "hiddenFxBps": 115,
+          "hours": 24
+        },
+        {
+          "rail": "Stablecoin USDC",
+          "fixedCents": 600,
+          "feeBps": 12,
+          "hiddenFxBps": 21,
+          "hours": 0.25
+        }
+      ]
+    }
+  },
+  "carry": {
+    "simulated": true,
+    "asOf": "2026-12-22T00:00:00.000Z",
+    "metaAndAssetCtxs": [
+      {
+        "universe": [
+          {
+            "name": "BTC"
+          },
+          {
+            "name": "ETH"
+          },
+          {
+            "name": "SOL"
+          }
+        ]
+      },
+      [
+        {
+          "markPx": "50010",
+          "oraclePx": "50000",
+          "openInterest": "9000",
+          "dayNtlVlm": "850000000",
+          "funding": "0.000075"
+        },
+        {
+          "markPx": "2498",
+          "oraclePx": "2500",
+          "openInterest": "30000",
+          "dayNtlVlm": "185000000",
+          "funding": "-0.000015"
+        },
+        {
+          "markPx": "99.9",
+          "oraclePx": "100",
+          "openInterest": "8500",
+          "dayNtlVlm": "7000000",
+          "funding": "0.0000125"
+        }
+      ]
+    ],
+    "predictedFundings": [
+      [
+        "BTC",
+        [
+          [
+            "BinPerp",
+            {
+              "fundingRate": "0.0001",
+              "fundingIntervalHours": 8
+            }
+          ],
+          [
+            "HlPerp",
+            {
+              "fundingRate": "0.000075",
+              "fundingIntervalHours": 1
+            }
+          ]
+        ]
+      ],
+      [
+        "ETH",
+        [
+          [
+            "BinPerp",
+            {
+              "fundingRate": "0.00008",
+              "fundingIntervalHours": 4
+            }
+          ],
+          [
+            "HlPerp",
+            {
+              "fundingRate": "-0.000015",
+              "fundingIntervalHours": 1
+            }
+          ]
+        ]
+      ],
+      [
+        "SOL",
+        [
+          [
+            "BinPerp",
+            {
+              "fundingRate": "0.0001",
+              "fundingIntervalHours": 8
+            }
+          ],
+          [
+            "HlPerp",
+            {
+              "fundingRate": "0.0000125",
+              "fundingIntervalHours": 1
+            }
+          ]
+        ]
+      ]
+    ]
+  }
+}

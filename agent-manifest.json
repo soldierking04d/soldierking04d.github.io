@@ -1,0 +1,85 @@
+{
+  "brand": "RateBeacon",
+  "networks": [
+    {
+      "name": "ratebeacon",
+      "front_man": "RateBeaconAgent",
+      "hocon": "./ratebeacon.network.json",
+      "description": "Read illustrative FX fee schedules and hourly funding cards, or check a public OpenClear seal.",
+      "sample_queries": [
+        "Which invoice corridors can you compare?",
+        "What does a simulated 10000 USD wire to EUR cost?"
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://api.openai.com/v1",
+    "byok_router": "https://api.openai.com/v1",
+    "mock": false
+  },
+  "allowed_peers": [],
+  "peer_policy": {
+    "mode": "open",
+    "deny_origins": [],
+    "note": "Read-only. No private context accepted."
+  },
+  "agent_mcp": {
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "network": "ratebeacon",
+    "front_man": "RateBeaconAgent",
+    "available": false,
+    "reason": "Static deployment. Four public reads are available through the action bridge."
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "ratebeacon",
+        "front_man": "RateBeaconAgent",
+        "aliases": [
+          "ratebeacon",
+          "RateBeaconAgent"
+        ],
+        "url": "ratebeacon"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  },
+  "actions": {
+    "version": 1,
+    "module": "./site-actions.js",
+    "bridge": "./bridge/action-bridge.html",
+    "callerOrigins": [
+      "*"
+    ],
+    "effects": {
+      "read": [
+        "list_corridors",
+        "get_rate_card",
+        "quote_settlement_rail",
+        "verify_clearing_seal"
+      ]
+    },
+    "agentTools": [
+      "list_corridors",
+      "get_rate_card",
+      "quote_settlement_rail",
+      "verify_clearing_seal"
+    ]
+  },
+  "integrity": {
+    "network_sha256": "fe91abe7ebebcd84b9a07810adde3421aa77835cfbe51fcdde05514e1381f148",
+    "snapshot_sha256": "ed1fb262c930a97c0d958f19462289da586511283f7df0f58a2e2e51ee7b0770"
+  }
+}
