@@ -1,0 +1,128 @@
+# MirrorFit · Free makeup shade & outfit quiz · MirrorFit
+
+> Choose a skin tone and scene for five makeup shades, four outfit pieces, ring light color and framing advice. Twelve combinations, no photo or sign-in.
+
+## 简体中文 / 免费妆造配色测试 · 出门上镜
+
+选肤色和场景，拿到五层妆容色号、四件穿搭、补光环和构图指南。十二种搭配，免登录，无需照片。
+
+### 在哪里看五层色号？
+选肤色与场景生成色卡，就能查看底妆、眼影、眉笔、唇色和腮红。编号对应出门上镜色卡，各品牌色号可能不同。
+
+### 不确定肤色，怎么选？
+固定场景，试两种肤色，先比唇颊搭配，再在窗边核对底妆与下颌线的色差。
+
+### 要上传照片或注册吗？
+不用。网页免费在本机配色，不调用相机。你可以分享配方图或复制文字清单。
+
+### 出门上镜 iPhone 版支持韩系实时试妆和男友拍照构图指引吗？
+即将上线的 iPhone 版可在实时镜面叠加底妆、眼影、眉色、唇色和腮红，试出韩系妆感。拍照时用虚线对齐全身或半身，水平仪帮助男友或朋友拍正。网页版只生成色卡。
+
+在 iPhone 上实时试五层妆，切换五色柔光环。把手机交给男友或朋友，跟着全身或半身构图虚线站好。
+
+iPhone 版即将上线。
+
+- [生成我的妆造卡](https://soldierking04d.github.io/mirrorfit/shade-quiz.html?lang=zh-Hans)
+- [出门上镜](https://soldierking04d.github.io/mirrorfit/?lang=zh-Hans)
+- [技术支持](https://soldierking04d.github.io/mirrorfit/support.html?lang=zh-Hans)
+- [隐私政策](https://soldierking04d.github.io/mirrorfit/privacy.html?lang=zh-Hans)
+
+## 繁體中文 / 免費妝容穿搭配色測驗 · 出門上鏡
+
+選膚色和場合，取得五層妝容色號、四件穿搭、補光環和構圖指南。十二種搭配，免登入，無需照片。
+
+### 在哪裡看五層色號？
+選膚色與場合產生色卡，就能查看底妝、眼影、眉筆、唇色和腮紅。編號對應出門上鏡色卡，各品牌色號可能不同。
+
+### 不確定膚色，怎麼選？
+固定場合，試兩種膚色，先比唇頰搭配，再在窗邊核對底妝與下顎線的色差。
+
+### 需要上傳照片或註冊嗎？
+不用。網頁免費在裝置上配色，不會開啟相機。可分享配方圖或複製文字清單。
+
+### 出門上鏡 iPhone 版支援韓系即時試妝和男友拍照構圖指引嗎？
+即將推出的 iPhone 版可在即時鏡面疊加底妝、眼影、眉色、唇色和腮紅，試出韓系妝感。拍照時用虛線對齊全身或半身，水平儀幫助男友或朋友拍正。網頁版只產生色卡。
+
+在 iPhone 上即時試五層妝，切換五色柔光環。把手機交給男友或朋友，跟著全身或半身構圖虛線站好。
+
+iPhone 版即將推出。
+
+- [產生我的造型卡](https://soldierking04d.github.io/mirrorfit/shade-quiz.html?lang=zh-Hant)
+- [出門上鏡](https://soldierking04d.github.io/mirrorfit/?lang=zh-Hant)
+- [技術支援](https://soldierking04d.github.io/mirrorfit/support.html?lang=zh-Hant)
+- [隱私權政策](https://soldierking04d.github.io/mirrorfit/privacy.html?lang=zh-Hant)
+
+## 한국어 / 무료 메이크업 & 코디 컬러 테스트 · 미러핏
+
+피부 톤과 장소에 맞는 메이크업 다섯 색상과 옷 네 가지, 조명 및 구도 팁을 받아보세요. 사진과 로그인 없이 12가지 조합을 즐겨 보세요.
+
+### 다섯 색상은 어디에 나오나요?
+피부 톤과 장소를 선택하면 베이스, 섀도, 눈썹, 립, 블러셔를 볼 수 있어요. 번호는 미러핏 기준이며 브랜드마다 다를 수 있어요.
+
+### 피부 톤이 헷갈린다면?
+같은 장소에서 두 가지 톤의 립과 볼 조합을 비교한 뒤 창가에서 턱선과 베이스 색을 확인하세요.
+
+### 사진이나 회원 가입이 필요한가요?
+아니요. 기기 안에서 무료로 조합하고 카메라는 사용하지 않아요. 카드 이미지를 공유하거나 목록을 복사할 수 있어요.
+
+### 미러핏 iPhone 카메라에서 K-뷰티 실시간 메이크업과 남자친구를 위한 구도 가이드를 쓸 수 있나요?
+출시 예정인 iPhone 앱에서는 실시간 거울에 베이스, 섀도, 눈썹, 립, 블러셔를 더해 K-뷰티 룩을 연출할 수 있어요. 남자친구나 친구가 전신·반신 점선과 수평계를 보며 찍을 수 있어요. 웹에서는 카드만 만들어요.
+
+iPhone에서 실시간으로 다섯 단계 메이크업과 다섯 가지 링 조명을 시험해 보세요. 친구에게 휴대폰을 건네고 전신 또는 반신 점선에 맞춰 서면 돼요.
+
+iPhone 출시 예정.
+
+- [내 스타일 카드 만들기](https://soldierking04d.github.io/mirrorfit/shade-quiz.html?lang=ko)
+- [미러핏](https://soldierking04d.github.io/mirrorfit/?lang=ko)
+- [고객 지원](https://soldierking04d.github.io/mirrorfit/support.html?lang=ko)
+- [개인정보 처리방침](https://soldierking04d.github.io/mirrorfit/privacy.html?lang=ko)
+
+## 日本語 / 無料メイク＆コーデ配色診断 · ミラーフィット
+
+肌の色とシーンで、メイク5色の色番と服4点、照明や構図のコツを提案。全12通り。写真・ログイン不要。
+
+### 5色の色番はどこで見られる？
+肌の色とシーンを選ぶと、ベース・アイシャドウ・眉・リップ・チークを表示します。番号はミラーフィットの色番で、ブランドごとに異なります。
+
+### 肌のトーンに迷ったら？
+同じシーンで2つのトーンのリップとチークを比べ、窓辺であごのラインとベースの色を確認してください。
+
+### 写真や登録は必要？
+不要です。無料で端末内で配色し、カメラは使いません。カードを画像で共有したり、リストをコピーしたりできます。
+
+### ミラーフィットのiPhoneカメラで韓国風メイクのリアルタイム試着や、彼氏向けの構図ガイドを使えますか？
+近日公開のiPhone版ではベース、アイシャドウ、眉、リップ、チークを重ねて韓国風メイクを試せます。全身・上半身の点線と水平器で彼氏や友人の撮影をサポート。ウェブ版は色見本のみです。
+
+iPhoneで5層のメイクをリアルタイムに試し、5色のリングライトを切り替え。撮る人にスマホを渡して、全身・上半身の点線ガイドに合わせましょう。
+
+iPhone 版は近日公開。
+
+- [コーデカードを作る](https://soldierking04d.github.io/mirrorfit/shade-quiz.html?lang=ja)
+- [ミラーフィット](https://soldierking04d.github.io/mirrorfit/?lang=ja)
+- [サポート](https://soldierking04d.github.io/mirrorfit/support.html?lang=ja)
+- [プライバシー](https://soldierking04d.github.io/mirrorfit/privacy.html?lang=ja)
+
+## English / Free makeup shade & outfit quiz · MirrorFit
+
+Choose a skin tone and scene for five makeup shades, four outfit pieces, ring light color and framing advice. Twelve combinations, no photo or sign-in.
+
+### Where do I find the shades?
+Make a card for your tone and setting to see foundation, eye shadow, brow, lip and blush. Codes refer to MirrorFit’s palette. Other brands may use different numbers.
+
+### Unsure of your tone?
+Try two tones for the same scene. Compare the lip and cheek colors, then check the base against your jawline by a window.
+
+### Do I need a selfie or account?
+No. The free quiz runs locally without camera access. Share the card as an image or copy the list.
+
+### Does MirrorFit offer K-beauty live makeup and boyfriend framing guides for the iPhone camera?
+The upcoming iPhone mirror lets you build a K-beauty look with five live layers. Dotted full and half-length guides plus a level help a partner or friend line up the shot. The web quiz makes a card without using the camera.
+
+Try five layers of makeup live on iPhone and switch between five ring light colors. Hand your phone to a friend and follow the dotted guides for full or half-length portraits.
+
+Coming soon to iPhone.
+
+- [Make my look card](https://soldierking04d.github.io/mirrorfit/shade-quiz.html?lang=en)
+- [MirrorFit](https://soldierking04d.github.io/mirrorfit/?lang=en)
+- [Support](https://soldierking04d.github.io/mirrorfit/support.html?lang=en)
+- [Privacy](https://soldierking04d.github.io/mirrorfit/privacy.html?lang=en)

@@ -1,0 +1,134 @@
+# TianJi · 2026 Fire Horse · Day Master & solar time · TianJi
+
+> Find your Day Master element and apparent solar time offset at local noon. A free cultural reading for 2026. No sign-in.
+
+## 简体中文 / 2026 丙午火马年五行简测与真太阳时 · 问天机
+
+出生日期和城市，算当地正午的真太阳时偏移、日主五行和一句火马年锦囊。免登录，仅供文化娱乐。
+
+### 真太阳时为什么会变？
+以当地 12 点为准，城市中心东经每度加 4 分钟，西经为负，再减去当天与 UTC 的时差，加上均时差近似值。时区与夏令时取自设备的历史数据，不同版本可能有差异。
+
+### 为什么换城市，五行可能不变？
+以 2000 年 1 月 7 日甲子日为基准，按公历午夜换日，用日干定五行。城市改变太阳时，正午校正通常不跨日。缺少出生时刻，午夜附近或按子初换日可能得出不同结果。这里只提供文化娱乐简测。
+
+### 需要上传生辰或安装 App 吗？
+不用，网页免费在浏览器内计算。只在你选择分享时才把不含生日和城市的结果交给系统。
+
+### 问天机 iPhone 版支持真太阳时八字和摇铜钱的六爻易经占卦吗？
+即将上线的 iPhone 版可用经度和均时差排八字。握稳手机轻摇六次，或点按投掷虚拟乾隆通宝，每次得到一爻。网页仅提供正午简测。
+
+在 iPhone 上离线排四柱、看十神和大运，摇乾隆通宝铜钱起六爻，抽妈祖六十甲子灵签，或拍下书桌看九宫风水明暗。生辰与照片留在本机。
+
+iPhone 版即将上线。
+
+- [揭晓我的五行](https://soldierking04d.github.io/tianji/2026-fire-horse.html?lang=zh-Hans)
+- [问天机](https://soldierking04d.github.io/tianji/?lang=zh-Hans)
+- [技术支持](https://soldierking04d.github.io/tianji/support.html?lang=zh-Hans)
+- [隐私政策](https://soldierking04d.github.io/tianji/privacy.html?lang=zh-Hans)
+
+## 繁體中文 / 2026 丙午火馬年五行簡測與真太陽時 · 問天機
+
+輸入出生日期和城市，查看當地正午的真太陽時偏移、日主五行與火馬年提點。免登入，僅供文化娛樂。
+
+### 真太陽時為什麼會變？
+以當地 12 點為準，市中心東經每度加 4 分鐘，西經為負，再減去當天與 UTC 的時差，加上均時差近似值。時區與日光節約時間取自裝置的歷史資料，不同版本可能有差異。
+
+### 為什麼換城市，五行可能不變？
+以 2000 年 1 月 7 日甲子日為基準，按國曆午夜換日，用日干定五行。城市改變太陽時，正午校正通常不跨日。缺少出生時刻，午夜附近或按子初換日可能得出不同結果。僅供文化娛樂。
+
+### 需要上傳生辰或安裝 App 嗎？
+不用，網頁免費在瀏覽器內計算。只有選擇分享時，才會把不含生日與城市的結果交給系統。
+
+### 問天機 iPhone 版支援真太陽時八字與搖銅錢的六爻易經占卦嗎？
+即將推出的 iPhone 版可用經度與均時差排八字。握穩手機輕搖六次，或點按投擲虛擬乾隆通寶，每次得到一爻。網頁僅提供正午簡測。
+
+在 iPhone 上離線排四柱、看十神和大運，搖乾隆通寶銅錢起六爻，抽媽祖六十甲子靈籤，或拍下書桌看九宮風水明暗。生辰與照片留在本機。
+
+iPhone 版即將推出。
+
+- [揭曉我的五行](https://soldierking04d.github.io/tianji/2026-fire-horse.html?lang=zh-Hant)
+- [問天機](https://soldierking04d.github.io/tianji/?lang=zh-Hant)
+- [技術支援](https://soldierking04d.github.io/tianji/support.html?lang=zh-Hant)
+- [隱私權政策](https://soldierking04d.github.io/tianji/privacy.html?lang=zh-Hant)
+
+## 한국어 / 2026 병오년 오행과 진태양시 간편 풀이 · 천기
+
+생년월일과 도시로 정오의 진태양시 보정값과 일간의 오행을 찾아보세요. 로그인 없이 즐기는 병오년 한마디.
+
+### 진태양시는 왜 달라지나요?
+현지 정오에 도심 경도 1도당 4분을 더하고(서경은 음수) 그날의 UTC 시차를 뺀 뒤 균시차 근삿값을 더해요. 과거 표준시와 서머타임은 기기 자료에 따라 다를 수 있어요.
+
+### 도시를 바꿔도 오행이 같은 이유는?
+2000년 1월 7일 갑자일을 기준으로 양력 자정에 날을 바꿔 일간의 오행을 구해요. 도시마다 태양시는 다르지만 정오에 날짜가 바뀌기는 드물어요. 출생 시각을 모르므로 자정 무렵이나 밤 11시를 기준으로 할 때 달라질 수 있어요. 재미로만 보세요.
+
+### 생년월일을 보내거나 앱을 설치해야 하나요?
+아니요. 브라우저에서 무료로 계산해요. 공유를 눌러야 생일과 도시를 뺀 결과가 기기의 공유 기능으로 넘어가요.
+
+### 천기 iPhone 앱에서 진태양시 사주와 동전을 흔드는 주역 육효를 체험할 수 있나요?
+출시 예정인 iPhone 앱에서는 경도와 균시차를 반영해 사주를 계산해요. 휴대폰을 잡고 여섯 번 가볍게 흔들거나 가상 건륭통보를 탭해 한 효씩 뽑아요. 웹은 정오 기준 간이 풀이만 제공해요.
+
+iPhone에서 오프라인으로 사주, 십신과 대운을 살펴보세요. 건륭통보 동전으로 육효를 뽑고 마조 육십갑자 제비를 읽거나 책상 사진의 구궁 풍수 명암을 비교해요. 생년월일과 사진은 기기에 남아요.
+
+iPhone 출시 예정.
+
+- [내 오행 보기](https://soldierking04d.github.io/tianji/2026-fire-horse.html?lang=ko)
+- [천기](https://soldierking04d.github.io/tianji/?lang=ko)
+- [고객 지원](https://soldierking04d.github.io/tianji/support.html?lang=ko)
+- [개인정보 처리방침](https://soldierking04d.github.io/tianji/privacy.html?lang=ko)
+
+## 日本語 / 2026年 丙午の五行と真太陽時を調べる · 天機
+
+生年月日と都市から正午の真太陽時と日干の五行を計算。丙午の年に向けた一言を楽しめます。ログイン不要。
+
+### 真太陽時はどう決まる？
+現地の正午を基準に、都心の東経1度ごとに4分を加え（西経は負）、その日のUTC時差を引き、均時差の近似値を加えます。過去の時差や夏時間は端末のデータによって異なります。
+
+### 都市を変えても五行が同じなのはなぜ？
+2000年1月7日の甲子を基準に、西暦の午前0時で日を区切り、日干から五行を求めます。都市で太陽時が変わっても正午は通常同じ日です。生時を使わないため、深夜の出生や23時で日を区切る流派では異なることがあります。娯楽用です。
+
+### 生年月日の送信やアプリのインストールは必要？
+不要です。ブラウザ内で無料で計算します。共有を選んだ時だけ、生年月日と都市を除く結果を端末の共有機能に渡します。
+
+### 天機のiPhone版では真太陽時の四柱推命と、銅銭を振る易占いを体験できますか？
+近日公開のiPhone版では経度と均時差を使って四柱を計算。端末をしっかり持って軽く6回振るか、タップで仮想の乾隆通宝を投げ、一爻ずつ立てます。ウェブ版は正午の簡易計算のみです。
+
+iPhoneで四柱・通変星・大運をオフラインで確認。乾隆通宝を振って六爻を立て、媽祖の六十甲子のおみくじを引き、机の写真で九宮風水の明暗を比較できます。出生情報と写真は端末内で処理します。
+
+iPhone 版は近日公開。
+
+- [五行を見る](https://soldierking04d.github.io/tianji/2026-fire-horse.html?lang=ja)
+- [天機](https://soldierking04d.github.io/tianji/?lang=ja)
+- [サポート](https://soldierking04d.github.io/tianji/support.html?lang=ja)
+- [プライバシー](https://soldierking04d.github.io/tianji/privacy.html?lang=ja)
+
+## English / 2026 Fire Horse · Day Master & solar time · TianJi
+
+Find your Day Master element and apparent solar time offset at local noon. A free cultural reading for 2026. No sign-in.
+
+### Why does solar time differ?
+At local noon, take four minutes per degree of city-center longitude (west is negative), subtract the UTC offset for that date and add an estimate of the equation of time. Historical offsets and daylight saving depend on your device’s time zone data.
+
+### Why can two cities give the same element?
+The day stem sets the element. We count Gregorian days from January 7, 2000 (Jia Zi) with a midnight boundary. Changing city shifts solar time but rarely the date at noon. Births near midnight or schools using a 23:00 boundary may differ. This is a cultural exercise.
+
+### Do I send my birth date or install anything?
+No. The free calculator runs in your browser. Only when you choose to share does it hand a result without your date or city to your device.
+
+### Does TianJi offer true solar time BaZi and a tactile I Ching coin oracle on iPhone?
+The upcoming iPhone app uses longitude and the equation of time for BaZi. Gently shake the phone six times or tap to cast virtual Qianlong coins, one line at a time. The web tool only offers a noon-based reading.
+
+Explore the Four Pillars, Ten Gods and decade cycles offline on iPhone. Shake Qianlong coins for a six-line reading, draw one of 60 Mazu lots or compare light in a nine-grid feng shui view of your desk. Birth data and photos stay on device.
+
+Coming soon to iPhone.
+
+- [Reveal my element](https://soldierking04d.github.io/tianji/2026-fire-horse.html?lang=en)
+- [TianJi](https://soldierking04d.github.io/tianji/?lang=en)
+- [Support](https://soldierking04d.github.io/tianji/support.html?lang=en)
+- [Privacy](https://soldierking04d.github.io/tianji/privacy.html?lang=en)
+
+## Calculation references
+
+- [Day-cycle anchor · 2000-01-07](https://www.calc-site.com/search_dates/1/7/2000)
+- [Equation of time · U.S. Naval Observatory](https://aa.usno.navy.mil/faq/eqtime)
+- [Solar calculations · NOAA](https://gml.noaa.gov/grad/solcalc/calcdetails.html)
